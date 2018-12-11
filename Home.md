@@ -1,0 +1,3 @@
+# Initial Blast Overpressure Prediction Program  
+When a launcher is launched it created overpressure. Overpressure is pressure above atmospheric pressure. The aim of this MATLAB code is to work out what the initial pressure distribution would be on the solid body worked out relatively to the launched motor nozzle at the start of launching when the launched motor is still in the mounted position. In this case the solid body is the tail body of a helicopter where the launcher is launched from. Knowing the pressure at every point on the solid body as predicted gives the necessary information to work out whether the material used for the solid body will be able the withstand the pressures safely.
+
